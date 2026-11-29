@@ -58,10 +58,14 @@ export const defaultLanguageAliases: Partial<
 		"ansible",
 		// https://marketplace.visualstudio.com/items?itemName=ms-azure-devops.azure-pipelines
 		"azure-pipelines",
-		// Built into VS Code: https://github.com/microsoft/vscode/blob/main/extensions/yaml/package.json
+		// https://github.com/microsoft/vscode/blob/main/extensions/yaml/package.json (built-in)
 		"dockercompose",
 		// https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-github-actions
 		"github-actions-workflow",
+	],
+	css: [
+		// https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss
+		"tailwindcss",
 	],
 };
 
