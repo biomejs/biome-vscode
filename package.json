@@ -210,7 +210,7 @@
 		"@rollup/plugin-commonjs": "29.0.3",
 		"@rollup/plugin-json": "6.1.0",
 		"@rollup/plugin-node-resolve": "16.0.3",
-		"@types/node": "24.19.2",
+		"@types/node": "24.19.4",
 		"@types/vscode": "^1.91.0",
 		"@vscode/vsce": "4.1.1",
 		"esbuild": "0.28.2",
