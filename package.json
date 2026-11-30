@@ -214,7 +214,7 @@
 		"@types/vscode": "^1.91.0",
 		"@vscode/vsce": "4.1.1",
 		"esbuild": "0.28.2",
-		"lefthook": "2.2.2",
+		"lefthook": "2.2.4",
 		"ovsx": "1.4.0",
 		"rollup": "4.68.7",
 		"rollup-plugin-copy": "3.5.0",
