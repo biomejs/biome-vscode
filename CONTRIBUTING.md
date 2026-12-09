@@ -59,6 +59,7 @@ new features.
 
 When you've made sure that your changes are working as expected, you can open a
 pull request against the `main` branch.
+
 - Create a new branch from the `main` branch.
 
   ```shell
@@ -92,6 +93,7 @@ To release a prerelease version of the extension ahead of a stable promotion,
 trigger the [**🌙 Release new prerelease version**](https://github.com/biomejs/biome-vscode/actions/workflows/release-prerelease.yaml) workflow manually.
 
 This workflow:
+
 - Patches the `package.json` version with a date-based prerelease identifier (e.g. `2024.08.221005`).
 - Builds and packages the extension.
 - Publishes the extension to the Visual Studio Marketplace and Open VSX Registry.
@@ -104,6 +106,7 @@ This workflow:
 To release a stable version of the extension, trigger the [**🚀 Release new stable version**](https://github.com/biomejs/biome-vscode/actions/workflows/release-stable.yaml) workflow manually.
 
 This workflow:
+
 - Computes the next version number based on the commit history.
 - Generates a changelog based on the commit history.
 - Tags the repository with the new version number.

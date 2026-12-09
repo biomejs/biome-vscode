@@ -10,7 +10,7 @@ let extension: Extension | undefined;
 export const activate = async (context: ExtensionContext) => {
 	extension = Extension.create(context);
 	await extension.init();
-	GritQL.init(context);
+	await GritQL.init(context);
 };
 
 /**

@@ -353,7 +353,7 @@ export default class Extension {
 		const createGlobalInstanceIfNotExists = async () => {
 			if (!this.biomes.get("global")) {
 				const biome = Biome.createGlobalInstance(this);
-				biome.start();
+				await biome.start();
 
 				this.biomes.set("global", biome);
 			}
@@ -403,6 +403,7 @@ export default class Extension {
 
 		// Register the listener for when the active text editor changes
 		window.onDidChangeActiveTextEditor(
+			// biome-ignore lint/nursery/noMisusedPromises: better handling, probably
 			debounce(async (editor?: TextEditor) => {
 				await createGlobalInstanceIfNeeded(editor);
 			}, 10),
