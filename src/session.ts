@@ -191,7 +191,7 @@ export default class Session {
 
 		const serverOptions: ServerOptions = {
 			command: this.bin.fsPath,
-			transport: TransportKind.stdio,
+			transport: TransportKind.socket,
 			args,
 		};
 
