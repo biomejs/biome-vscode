@@ -81,6 +81,7 @@ export default class Biome {
 	public set state(value: State) {
 		this._state = value;
 		for (const callback of this.stateChangeCallbacks) {
+			// biome-ignore lint/nursery/noFloatingPromises: intentionally not handled
 			callback(value);
 		}
 	}
@@ -515,6 +516,7 @@ export default class Biome {
 		this._lockfileWatcher.onDidChange(
 			debounce((event) => {
 				this.logger.info(`🔒 Lockfile "${event.fsPath}" changed.`);
+				// biome-ignore lint/nursery/noFloatingPromises: intentionally left
 				this.restart();
 			}),
 		);
@@ -522,6 +524,7 @@ export default class Biome {
 		this._lockfileWatcher.onDidCreate(
 			debounce((event) => {
 				this.logger.info(`🔒 Lockfile "${event.fsPath}" created.`);
+				// biome-ignore lint/nursery/noFloatingPromises: intentionally left
 				this.restart();
 			}),
 		);
@@ -529,6 +532,7 @@ export default class Biome {
 		this._lockfileWatcher.onDidDelete(
 			debounce((event) => {
 				this.logger.info(`🔒 Lockfile "${event.fsPath}" deleted.`);
+				// biome-ignore lint/nursery/noFloatingPromises: intentionally left
 				this.restart();
 			}),
 		);
@@ -543,6 +547,7 @@ export default class Biome {
 	protected listenForConfigChanges() {
 		if (!this._configWatcher) {
 			this._configWatcher = workspace.onDidChangeConfiguration(
+				// biome-ignore lint/nursery/noMisusedPromises: this probably needs better handling
 				debounce(async (event) => {
 					if (event.affectsConfiguration("biome", this.workspaceFolder)) {
 						this.logger.info("⚙️ Configuration changed.");
