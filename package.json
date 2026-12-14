@@ -252,7 +252,7 @@
 		"@changesets/changelog-github": "1.0.1",
 		"@changesets/cli": "3.1.0",
 		"@rollup/plugin-commonjs": "29.1.1",
-		"@rollup/plugin-json": "6.1.0",
+		"@rollup/plugin-json": "6.2.0",
 		"@rollup/plugin-node-resolve": "16.0.3",
 		"@types/node": "24.19.4",
 		"@types/vscode": "^1.91.0",
