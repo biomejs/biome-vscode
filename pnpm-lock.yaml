@@ -201,8 +201,8 @@ importers:
         specifier: 3.1.0
         version: 3.1.0
       '@rollup/plugin-commonjs':
-        specifier: 29.1.1
-        version: 29.1.1(rollup@4.69.3)
+        specifier: 29.1.2
+        version: 29.1.2(rollup@4.69.3)
       '@rollup/plugin-json':
         specifier: 6.2.0
         version: 6.2.0(rollup@4.69.3)
@@ -949,8 +949,8 @@ packages:
     resolution: {integrity: sha512-pOr5+q1fLYKwFN3LAJuGZEnfXDcQ73zqgDHMtGy+K+uIoUqyY+6MeDCWFwfu+4EFuq76I5EPFofoNAI+Bmmq4A==}
     engines: {node: '>=22.13'}
 
-  '@rollup/plugin-commonjs@29.1.1':
-    resolution: {integrity: sha512-zOyn4U4D2oSZWZPb270yO1JIReLaPm7xeNMpYYnZc+agLWr9ENDz+zfnj3z9BeG2P/eKE2ydUTsEuGpzw3k77Q==}
+  '@rollup/plugin-commonjs@29.1.2':
+    resolution: {integrity: sha512-O2DAV5xoOIL2hufphHYOF0rvp08TE3EJ0sxSlBBU1Phmz1t6i6yMVkGEKrH3Yni/6Yu7T/qBkcmD0MWhVb2Kbg==}
     engines: {node: '>=16.0.0 || 14 >= 14.17'}
     peerDependencies:
       rollup: ^2.68.0||^3.0.0||^4.0.0||^5.0.0
@@ -2834,7 +2834,7 @@ snapshots:
 
   '@pnpm/deps.graph-sequencer@1100.0.1': {}
 
-  '@rollup/plugin-commonjs@29.1.1(rollup@4.69.3)':
+  '@rollup/plugin-commonjs@29.1.2(rollup@4.69.3)':
     dependencies:
       '@rollup/pluginutils': 5.6.1(rollup@4.69.3)
       commondir: 1.0.1
